@@ -129,6 +129,10 @@
     }
     .nav-links a:hover { color: var(--gold); }
 
+    @media (max-width: 960px) {
+      .nav-links { gap: 1rem; }
+    }
+
     .nav-burger {
       display: none;
       flex-direction: column;
@@ -448,6 +452,75 @@
         var(--black) 24px, var(--black) 28px
       );
       opacity: 0.7;
+    }
+
+    /* ============================================================
+       CINEMATICA (album)
+    ============================================================ */
+    .cinematica { background: var(--black); }
+
+    .album-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .album-cover {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+      object-fit: cover;
+      background: var(--surface);
+    }
+
+    .album-text .album-hook {
+      font-family: 'DM Serif Display', serif;
+      font-style: italic;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      line-height: 1.3;
+      color: var(--red-br);
+      margin: 2rem 0 1.4rem;
+    }
+
+    .album-text p {
+      font-size: 1.05rem;
+      line-height: 1.85;
+      color: var(--cream-dim);
+      margin-bottom: 1.4rem;
+    }
+    .album-text strong { color: var(--cream); font-weight: 700; }
+
+    .album-follow {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .album-live {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 3rem;
+      align-items: center;
+      margin-top: 5rem;
+    }
+
+    .album-credits { list-style: none; }
+    .album-credits li {
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--surface2);
+      color: var(--cream);
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .album-credits .label { display: block; margin-bottom: 0.2rem; }
+
+    @media (max-width: 860px) {
+      .album-grid, .album-live { grid-template-columns: 1fr; }
+      .album-grid { gap: 3rem; }
+      .album-live { gap: 2rem; margin-top: 4rem; }
     }
 
     /* ============================================================
@@ -1056,6 +1129,7 @@
     <span></span><span></span><span></span>
   </button>
   <ul class="nav-links" id="navMenu">
+    <li><a href="#cinematica">Cinematica</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#videos">Videos</a></li>
     <li><a href="#shows">Shows</a></li>
@@ -1116,6 +1190,77 @@
     <span class="ticker-item">Los Angeles</span>
   </div>
 </div>
+
+<div class="deco-line"></div>
+
+<!-- ============================================================
+     CINEMATICA (album)
+============================================================ -->
+<section class="cinematica" id="cinematica">
+  <div class="container">
+    <div class="album-grid">
+
+      <img class="album-cover reveal"
+           src="https://media.sadubas.com/cinematica-cover-195c3b77.webp"
+           width="1254" height="1254"
+           alt="Cinematica album cover: SADUBAS performing beneath a disco ball, their name projected across the wall behind them"
+           decoding="async">
+
+      <div class="album-text">
+        <div class="reveal d1">
+          <span class="label">The Forthcoming Album</span>
+          <h2 class="section-title" style="margin-top:0.8rem;">Cinema<span class="gold">tica</span></h2>
+          <div class="rule"></div>
+        </div>
+
+        <div class="reveal d2">
+          <p class="album-hook">A soundtrack for a film that never existed.</p>
+          <p>
+              <strong>Cinematica</strong> draws from 1980s Bombay cinema, a South Asian upbringing
+              in North Carolina, and the scenes SADUBAS found later in San Francisco and Los Angeles.
+          </p>
+          <p>
+              Tabla and bansuri move through analog synths, heavy drums, deep bass and
+              dubbed-out effects. Ten tracks unfold as one continuous sequence.
+              Each track is a scene, and each transition is part of the story.
+          </p>
+          <p>Follow SADUBAS to hear when it arrives.</p>
+        </div>
+
+        <div class="album-follow reveal d3">
+          <a href="https://sadubas.bandcamp.com/" target="_blank" rel="noopener" class="btn btn-gold">Follow on Bandcamp</a>
+          <a href="https://www.instagram.com/sadubas" target="_blank" rel="noopener" class="btn btn-ghost">Instagram</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="album-live">
+      <div class="reveal">
+        <div class="video-embed-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/K7yc3vkW1ZA?rel=0&color=white&modestbranding=1"
+            title="Amani by SADUBAS — Live at the Bowers Museum"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+        <div class="video-info">
+          <h3>Amani</h3>
+          <p>Live at the Bowers Museum &nbsp;·&nbsp; Santa Ana &nbsp;·&nbsp; July 2023</p>
+        </div>
+      </div>
+
+      <ul class="album-credits reveal d1">
+        <li><span class="label">Written, composed &amp; arranged by</span>Ameet Mehta &amp; Robin Sukhadia</li>
+        <li><span class="label">Produced in part by</span>Bardo Martinez</li>
+        <li><span class="label">Featuring</span>Sheela Bringi, Neela Banerjee, Sakshi Chopra, Clinton Patterson, Rajen Sukhadia</li>
+        <li><span class="label">Mixed &amp; mastered by</span>Collin Davis</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
 <div class="deco-line"></div>
 
@@ -1688,6 +1833,7 @@
   <div class="footer-logo">SADUBAS</div>
   <div class="footer-tagline">The Sadhus of Bass &nbsp;·&nbsp; Los Angeles</div>
   <ul class="footer-nav">
+    <li><a href="#cinematica">Cinematica</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#videos">Videos</a></li>
     <li><a href="#shows">Shows</a></li>
