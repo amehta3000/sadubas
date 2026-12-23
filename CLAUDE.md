@@ -69,7 +69,7 @@ classes); an `IntersectionObserver` adds `in` when they enter the viewport.
 
 ## `index.html`
 
-Sticky `#nav` over: hero (`#home`) → About (`#about`) → Videos (`#videos`) →
+Sticky `#nav` over: hero (`#home`) → Cinematica (`#cinematica`) → About (`#about`) → Videos (`#videos`) →
 Upcoming Shows (`#shows`) → Show History (`#history`) → Gallery (`#gallery`) →
 Connect (`#connect`) → Booking (`#booking`).
 
@@ -81,6 +81,11 @@ Sections alternate `var(--black)` / `var(--dark)` backgrounds separated by
 **Hero image**: the `url('https://media.sadubas.com/hero-banner.png')` reference
 inside `.hero-bg`. Mobile uses a different `background-position` — both have
 been tuned so neither face is cropped; re-check both breakpoints if you touch it.
+
+**Cinematica** (`#cinematica`): cover, short story, Amani video, credits and
+follow links for the forthcoming album. The copy is condensed from the label
+page and does not update with it. Never link the label page or its Dropbox kit
+from here.
 
 **Adding a show** (`#shows`): copy a `.show-item` `<li>` and update the date
 block, title, venue, location and ticket link. Use class `tickets` or `free` on
